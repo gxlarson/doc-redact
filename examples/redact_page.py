@@ -32,8 +32,8 @@ boxes = [
     Annotation("name", BBox(left=330, top=138, width=121, height=26)),        # typed name
     Annotation("ssn", BBox(left=330, top=190, width=121, height=26)),
     Annotation("birth_date", BBox(left=330, top=242, width=154, height=26)),
-    Annotation("name", BBox(left=333, top=558, width=143, height=31)),        # handwritten name
-    Annotation("name", BBox(left=328, top=618, width=167, height=28)),        # handwritten spouse
+    Annotation("name", BBox(left=333, top=558, width=143, height=30)),        # handwritten name
+    Annotation("name", BBox(left=328, top=617, width=167, height=29)),        # handwritten spouse
     Annotation("birth_date", BBox(left=334, top=677, width=126, height=21)),  # handwritten date
 ]
 doc = Document(url="page.png", annotations=boxes)

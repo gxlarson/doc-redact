@@ -85,7 +85,7 @@ def compose(seed: int) -> tuple[list[Field], str]:
         # Handwritten entries: the same person signing in, and a second mention of the surname.
         Field("SIGNED BY (PRINT)", "name", f"{first} {surname}", handwritten=True),
         Field("SPOUSE NAME", "name", f"{fakedata.fake_name(plain).split()[0]} {surname}", handwritten=True),
-        Field("DATE SIGNED", "birth_date", fakedata.fake_date(), handwritten=True),
+        Field("SPOUSE DATE OF BIRTH", "birth_date", fakedata.fake_date(), handwritten=True),
     ]
     return fields, person
 
